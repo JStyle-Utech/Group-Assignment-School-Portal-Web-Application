@@ -1,5 +1,5 @@
 /*
-  School Portal - nav.js
+  School Portal - nav_dashboard.js
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655

@@ -3,11 +3,11 @@
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655
-    3. Jaheem Style | 2502161
-    4. Abigail Reid | 2502162
-    5. Ameallia Williams | 2502163
+    3. Jaheem Style | 2403277
+    4. Abigail Reid | 2501978
+    5. Ameallia Williams | 2501198
   Purpose: Subjects page - choose a grade level and subject, then load the student list
-  Note: storage.js, auth.js and teacher-flow.js must be loaded before this file
+
 */
 
 // Get the page elements we need

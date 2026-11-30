@@ -1,15 +1,15 @@
 /*
-  CIT2011 Web Programming - School Portal Group Project
+  CIT2011 Web Programming - Group Project
   File: js/teacher-grades.js
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655
-    3. Jaheem Style | 2502161
+    3. Jaheem Style | 2403277
     4. Abigail Reid | 2501978
-    5. Ameallia Williams | 2502163
+    5. Ameallia Williams | 2501198
 
   Batch Grade Entry logic for teacher/grade-entry.html (score table and CSV batch upload)
-  Note: storage.js, auth.js, teacher-flow.js and batch-upload.js must be loaded before this file
+
 */
 
 document.addEventListener("DOMContentLoaded", function () {

@@ -3,19 +3,14 @@
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655
-    3. Jaheem Style | 2502161
-    4. Abigail Reid | 2502162
-    5. Ameallia Williams | 2502163
+    3. Jaheem Style | 2403277
+    4. Abigail Reid | 2501978
+    5. Ameallia Williams | 2501198
   Purpose: Batch upload of grades from a CSV file. Used by the administrator
            (admin/grades.html) and the teacher (teacher/grade-entry.html).
            Every row is checked: the student must exist, must be Active, and the
            score must be a number from 0 to 100.
-  Note: storage.js must be loaded before this file
 
-  The CSV file has two columns and looks like this:
-      student_id,score
-      S2026-001,85
-      S2026-002,72.5
 */
 
 /* ---------- Reading the file ---------- */

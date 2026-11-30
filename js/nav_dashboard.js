@@ -3,9 +3,9 @@
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655
-    3. Jaheem Style | 2502161
-    4. Abigail Reid | 2502162
-    5. Ameallia Williams | 2502163
+    3. Jaheem Style | 2403277
+    4. Abigail Reid | 2501978
+    5. Ameallia Williams | 2501198
   Purpose: Opens and closes the menu on small screens, and labels table cells so tables can stack on phones
 */
 

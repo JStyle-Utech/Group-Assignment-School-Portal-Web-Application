@@ -1,12 +1,12 @@
 /*
-  CIT2011 Web Programming - School Portal Group Project
+  CIT2011 Web Programming - Group Project
   File: js/teacher-report.js
   Group Members (Name | ID# | Fridays 12:00 PM - 1:50 PM):
     1. Shantelle Young | 2502159
     2. Domonique Butler | 2409655
-    3. Jaheem Style | 2502161
-    4. Abigail Reid | 2502162
-    5. Ameallia Williams | 2502163
+    3. Jaheem Style | 2403277
+    4. Abigail Reid | 2501978
+    5. Ameallia Williams | 2501198
 
   Report card generator - compiles one student's saved scores into an on-screen report card
 */
